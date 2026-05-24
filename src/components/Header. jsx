@@ -1,0 +1,30 @@
+function Header() {
+  return (
+    <nav
+      style={{
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "space-between",
+        padding: "20px",
+        background: "#090b13", 
+      }}
+    >
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg"
+        alt=""
+        style={{ width: "100px" }}
+      />
+
+      <div style={{ display: "flex", gap: "20px" }}>
+        <span>HOME</span>
+        <span>SEARCH</span>
+        <span>WATCHLIST</span>
+        <span>ORIGINALS</span>
+        <span>MOVIES</span>
+        <span>SERIES</span>
+      </div>
+    </nav>
+  );
+}
+
+export default Header;
